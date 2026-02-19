@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+.env
+_generation/
+__pycache__/
+*.pyc
+.vscode/settings.json
